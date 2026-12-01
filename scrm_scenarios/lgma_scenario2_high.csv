@@ -1,0 +1,9 @@
+﻿model_step,microbial_process,p_occurrence,distribution,contamination_basis,parameter_1,parameter_2,parameter_3,scope,cluster_size,pattern
+Initial Contamination,Contamination/Removal,8.165,Normal (log10),per g,-2.65,0.8,NA,NA,100,uniform
+Primary Raw Material Production,Increase/Reduction,100,Normal (log10),NA,0,0,NA,100,NA,NA
+Irrigation Water Contamination,Contamination/Removal,100,Normal (log10),per g,-6,1,NA,NA,100,uniform
+Harvesting,Increase/Reduction,100,Normal (log10),NA,0,0,NA,100,NA,NA
+Processing,Increase/Reduction,100,Normal (log10),NA,-2.25,0.17,NA,100,NA,NA
+Presentation to Consumer (Retail),Increase/Reduction,100,Normal (log10),NA,-0.92,0.21,NA,100,NA,NA
+Risk Output Testing,Risk Output Test,100,NA,NA,300,1,1,NA,NA,NA
+Consumer Handling,Increase/Reduction,100,Normal (log10),NA,-0.57,0.38,NA,100,NA,NA
