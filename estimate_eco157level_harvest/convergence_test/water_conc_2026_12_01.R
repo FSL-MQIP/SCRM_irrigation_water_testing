@@ -3,7 +3,7 @@
 baseline_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -1.9, sd = 0.99)
+    a <- rnorm(1, mean = -2.8, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -14,7 +14,7 @@ baseline_compliant <- function(n){
 scenario1_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -2.5, sd = 0.99)
+    a <- rnorm(1, mean = -3.4, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -24,7 +24,7 @@ scenario1_compliant <- function(n){
 scenario2_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -2.9, sd = 0.99)
+    a <- rnorm(1, mean = -3.7, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -34,7 +34,7 @@ scenario2_compliant <- function(n){
 scenario3_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -1.7, sd = 0.99)
+    a <- rnorm(1, mean = -2.6, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -44,7 +44,7 @@ scenario3_compliant <- function(n){
 scenario4_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -3.5, sd = 0.99)
+    a <- rnorm(1, mean = -4.4, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -54,7 +54,7 @@ scenario4_compliant <- function(n){
 scenario5a_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -2.4, sd = 0.99)
+    a <- rnorm(1, mean = -3.3, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }
@@ -64,7 +64,7 @@ scenario5a_compliant <- function(n){
 scenario5b_compliant <- function(n){
   ans <- vector(mode = "logical", length = n)
   for(i in 1:length(ans)){
-    a <- rnorm(1, mean = -2.9, sd = 0.99)
+    a <- rnorm(1, mean = -3.8, sd = 0.99)
     a_un <- 10^a
     ans[i] <- a_un
   }

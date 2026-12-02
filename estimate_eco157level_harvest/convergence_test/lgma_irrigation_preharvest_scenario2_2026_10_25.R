@@ -22,7 +22,7 @@ days_of_irrigation <- function(n){
 }
 
 #Water related parameters 
-source("water_conc_2026_10_25.R")
+source("water_conc_2026_12_01.R")
 
 stec_genec_ratio <- 20 #Percent of STEC to all E. coli in irrigation water
 
